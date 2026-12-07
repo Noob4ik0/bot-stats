@@ -2,19 +2,19 @@
 
 Daily statistics from crypto and farming bots.
 
-## Latest — 2026-12-06
+## Latest — 2026-12-07
 
 ### 📰 Crypto News Bot (Farcaster)
-- Posts today: **0**
-- Posts this week: **45**
-- Score 8-10: 545 | Score 7: 319
+- Posts today: **2**
+- Posts this week: **43**
+- Score 8-10: 546 | Score 7: 323
 
 ### 🤖 Tempo Farm
 - Spent today: **0.0 USDC.e**
 - Spent this week: **0.0 USDC.e**
 - Active wallets: 9 (w01–w09)
 
-[View full stats](stats/2026-12-06.md)
+[View full stats](stats/2026-12-07.md)
 
 ---
 *Auto-updated daily at 13:00 UTC*
